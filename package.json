@@ -1,0 +1,23 @@
+{
+  "name": "llm-discussion",
+  "version": "1.0.0",
+  "description": "ChatGPT、Gemini、Claudeによる議論ワークフロー (LangGraph)",
+  "private": true,
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "discuss": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@langchain/anthropic": "^0.3.11",
+    "@langchain/core": "^0.3.27",
+    "@langchain/google-genai": "^0.1.6",
+    "@langchain/langgraph": "^0.2.36",
+    "@langchain/openai": "^0.3.16",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
